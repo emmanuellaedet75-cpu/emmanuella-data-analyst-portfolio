@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Download, ArrowRight, MapPin } from 'lucide-react';
-import edaImg from '../../../Assets/emmanuella.edet.png';
+import edaImg from '../../assets/Emmanuella.edet.png';
 import cvFile from '../../../Assets/Emmanuella_Augustine_Edet_DataAnalyst_CV_1.docx?url';
 
 const Hero = () => {
