@@ -1,0 +1,42 @@
+EMMANUELLA EDET
+Data Analyst | Database & BI Specialist
+📍 Uyo, Akwa Ibom, Nigeria
+✉ emmanuella.edet75@gmail.com
+🔗www.linkedin.com/in/emmanuella-edet
+📞 +234 8036734159
+PROFESSIONAL SUMMARY
+Results-driven Data Analyst with hands-on experience in Power BI dashboard development, Python scripting, and relational database design. Skilled at cleaning complex datasets, building executive-level visualizations, and surfacing insights that support business decisions. Pursuing a Postgraduate Diploma in Computer Science with a research focus on optimized database frameworks for e-commerce — ready to add immediate value to a live analytics team.
+KEY SKILLS
+Data Analysis & EDA:  Exploratory Data Analysis, statistical reasoning, trend identification, data storytelling
+BI & Dashboards:  Power BI (DAX, drill-through, tooltips, conditional formatting), Excel (PivotTables, charts, VLOOKUP, formulas)
+Data Cleaning:  Power Query, Python (Pandas), CSV/structured data wrangling
+Programming:  Python (for loops, OOP, conditionals, data pipelines), SQL (basic queries & joins)
+Database & Design:  Relational database design, ER modelling, normalization to 3NF, UML diagrams
+Tools & Platforms:  VS Code, Jupyter Notebook, Power BI Service, Microsoft Excel, Google Sheets
+Soft Skills:  Analytical thinking, clear communication, self-directed learning, team collaboration
+EXPERIENCE
+Junior Data Analyst (Cohort 3) Start Innovation/Talent port Program
+Jan 2026 – Present   •   Remote, Nigeria
+Built a multi-page Power BI sales dashboard covering revenue, profit, regional performance, and product category breakdowns, enabling data-driven decisions across departments.
+Designed a Python-based shipment risk-flagging pipeline using conditional logic to classify 500+ shipments by risk level, reducing manual review time.
+Performed warehouse location analysis in Python, delivering plain-language insights for operations leadership on cost optimization across 3 regions.
+Completed data cleaning of a large logistics CSV in Power Query, standardizing formats, removing duplicates, and resolving null values to improve dataset integrity by ~30%.
+Created DAX measures including SUMX, DATEDIFF, RANKX, and month-over-month growth calculations for executive reporting.
+Research Analyst (Postgraduate Diploma)University of Uyo, Dept. of Computer Science
+Sep 2025 – Present   •   Uyo, Akwa Ibom
+Designing an optimized relational database framework for e-commerce platforms in developing economies, incorporating 3NF normalization, ER modelling, and security architecture.
+Conducting primary research using quantitative methodology with null/alternative hypothesis testing to validate framework performance improvements.
+Produced academic documentation including a full project proposal, defense brief, and Background of the Study with APA 7th Edition citations.
+EDUCATION
+Postgraduate Diploma in Computer Science
+University of Uyo, Akwa Ibom State, Nigeria  •  2025 – Present
+Relevant coursework: Systems Analysis & Design (CSC 631), Logic Programming (SWI-Prolog), Database Systems, Research Methodology
+CERTIFICATIONS
+Mar 2026 Microsoft x Simplilearn — Power BI for Beginners
+2026 Google Data Analytics Professional Certificate (In Progress)
+NOTABLE PROJECTS
+Superstore America Executive Dashboard/Power BI + Recharts
+Built an interactive C-Suite dashboard with KPI tiles, revenue trends, regional breakdowns, and product performance charts using navy/gold executive design language.
+Shipment Risk Classifier Python
+Developed a logistics dataset with 500+ records, applying conditional logic and for-loop pipelines to flag high-risk shipments and compute derived KPIs.
+Open to remote and hybrid opportunities   Available immediately
